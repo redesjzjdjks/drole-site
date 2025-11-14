@@ -1,0 +1,36 @@
+body {
+    margin: 0;
+    padding: 40px;
+    font-family: Arial, sans-serif;
+    overflow: hidden; /* empêche les scrollbars */
+}
+
+h1 {
+    margin-bottom: 40px;
+    font-size: 30px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 18px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    margin-right: 20px;
+    transition: 0.2s;
+}
+
+/* Bouton Oui qui se déplace */
+#btnOui {
+    position: absolute;
+    left: 200px;
+    top: 200px;
+    background-color: green;
+    color: white;
+}
+
+/* Bouton Non */
+#btnNon {
+    background-color: red;
+    color: white;
+}
